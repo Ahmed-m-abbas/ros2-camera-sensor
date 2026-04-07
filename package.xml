@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>ros2_camera_sensor</name>
+  <version>0.1.0</version>
+  <description>Add a Gazebo camera sensor to a differential drive robot, bridge /camera/image into ROS2, and view it live in RViz alongside the lidar scan.</description>
+  <maintainer email="ahmed@example.com">Ahmed M. Abbas</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ros_gz_bridge</exec_depend>
+  <exec_depend>teleop_twist_keyboard</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
